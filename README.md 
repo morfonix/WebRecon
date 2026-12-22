@@ -1,0 +1,107 @@
+WebRecon 2.0
+
+English
+
+About
+
+WebRecon is a Python-based command-line project for collecting and organizing publicly available information about websites.
+
+Features
+
+- HTTP header analysis
+- Web technology identification
+- Internal link collection
+- TLS information inspection
+- JSON report generation
+
+Requirements
+
+- Python 3
+- pip
+
+Installation
+
+1. Clone the repository:
+
+git clone https://github.com/morfonix/WebRecon.git
+cd WebRecon
+
+2. Create a virtual environment:
+
+python -m venv .venv
+
+3. Activate it.
+
+Windows:
+
+.venv\Scripts\Activate.ps1
+
+Linux / macOS:
+
+source .venv/bin/activate
+
+4. If the project includes a "requirements.txt" file, install its dependencies:
+
+pip install -r requirements.txt
+
+Getting started
+
+See the project's entry-point script and its help output for available command-line options.
+
+Responsible use
+
+Use this software only on websites you own or have explicit permission to examine.
+
+---
+
+Русский
+
+О проекте
+
+WebRecon — консольный проект на Python для сбора и систематизации общедоступной информации о веб-сайтах.
+
+Возможности
+
+- Анализ HTTP-заголовков
+- Определение веб-технологий
+- Сбор внутренних ссылок
+- Просмотр информации о TLS
+- Формирование JSON-отчётов
+
+Требования
+
+- Python 3
+- pip
+
+Установка
+
+1. Склонируйте репозиторий:
+
+git clone https://github.com/YOUR_USERNAME/WebRecon.git
+cd WebRecon
+
+2. Создайте виртуальное окружение:
+
+python -m venv .venv
+
+3. Активируйте окружение.
+
+Windows:
+
+.venv\Scripts\Activate.ps1
+
+Linux / macOS:
+
+source .venv/bin/activate
+
+4. Если в проекте есть файл "requirements.txt", установите зависимости:
+
+pip install -r requirements.txt
+
+Запуск
+
+Посмотрите основной файл программы и справку проекта, чтобы узнать доступные параметры запуска.
+
+Ответственное использование
+
+Используйте программу только для собственных сайтов или с явного разрешения их владельцев.
